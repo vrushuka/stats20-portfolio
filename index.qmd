@@ -1,0 +1,118 @@
+---
+title: "Vrushavi Kagita Portfolio"
+format:
+  html:
+    theme: cosmo
+    toc: false
+    self-contained: true
+---
+
+```{=html}
+<style>
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background-color: #f4f8fb;
+  border-radius: 18px;
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.button {
+  background-color: #2774AE;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+</style>
+```
+
+::: hero
+![](profile.jpg)
+
+# Vrushavi Kagita
+
+### UCLA Data Science & Statistics Student
+
+I am interested in data analytics, machine learning, statistical modeling, and building data-driven tools.
+
+[View My Resume](ResumeVrushaviKagita.pdf){.button}
+:::
+
+## About Me
+
+I am a UCLA student studying Data Science and Statistics with a minor in Data Science Engineering. I am interested in using data to understand real-world problems, build predictive models, and communicate insights clearly.
+
+Through my coursework, research experience, and personal projects, I have worked with Python, SQL, R, machine learning, data visualization, and statistical analysis. My goal is to keep building projects that are practical, meaningful, and useful in real-world settings.
+
+## Skills
+
+**Languages:** Python, SQL, R, JavaScript, MATLAB, C++
+
+**Libraries/Tools:** pandas, NumPy, scikit-learn, Matplotlib, Plotly, ggplot2, dplyr
+
+**Interests:** Data pipelines, ETL automation, model evaluation, dashboard design, statistical modeling
+
+## Projects
+
+::: project-card
+### NYC Airbnb Price Prediction
+
+This project used NYC Airbnb listing data to predict Airbnb listing prices based on numerical and categorical features. I explored price, minimum nights, reviews, availability, room type, and neighborhood group to identify patterns and possible outliers.
+
+**Tools used:** Python, pandas, scikit-learn, machine learning
+
+**Outcome:** Built and evaluated a linear regression model using an 80/20 train-test split and compared train and test MSE to assess model performance.
+:::
+
+::: project-card
+### Student Habits and Academic Performance
+
+This project explored how student habits and lifestyle factors relate to final exam performance. I analyzed variables such as study hours, attendance, sleep, diet quality, social media use, and exam scores.
+
+**Tools used:** R, ggplot2, dplyr, RMarkdown
+
+**Outcome:** Found that study hours had the clearest positive relationship with exam scores, while attendance and diet quality showed weaker relationships.
+:::
+
+::: project-card
+### Knowledge Graph Automation & Risk Analytics
+
+This project focused on building a Python and SQL analytics pipeline to ingest, clean, and normalize transaction data for risk analysis. It connected buyers, products, and vendors to identify relationship patterns and possible anomalies.
+
+**Tools used:** Python, SQL, Flask, Plotly
+
+**Outcome:** Created dashboard-style visualizations to display KPIs, anomaly patterns, and entity relationships.
+:::
+
+## Resume
+
+[Click here to view my resume](ResumeVrushaviKagita.pdf){.button}
+
+## Contact
+
+**Email:** vrushavik@gmail.com
+
+**LinkedIn:** [Vrushavi Kagita](https://www.linkedin.com/in/vrushavi-kagita-974337215/)
+
+**GitHub:** [vrushuka](https://github.com/vrushuka)
